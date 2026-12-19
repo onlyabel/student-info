@@ -9,3 +9,5 @@ A simple tool to calculate your Cumulative Grade Point Average (CGPA).
 
 ## How to Use
 Open the app, enter your course credits and grades, and view your final score.
+
+  Abel woldetsadik
